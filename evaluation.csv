@@ -1,0 +1,13 @@
+case_id,item_id,expected,ai_status,ai_evidence,review_note
+CASE-01,CHK-01,Present,Present,delivers continuous positive airway pressure for the treatment of obstructive sleep apnea in adults in the home. Intended users are adult patients and their caregivers.,Both the purpose and intended users are stated.
+CASE-01,CHK-02,Present,Present,"AeroSleep CPAP-200 Instructions for Use, IFU-200-EN Rev B",The IFU has a title and document ID. The excerpt also identifies LBL-200 Rev A.
+CASE-01,CHK-03,Present,Present,"Risk management file RMF-200 Rev C, prepared using ISO 14971, records the mask disconnect scenario, its alarm control, and the residual risk review.",RMF-200 Rev C identifies the risk file and records a control and residual risk review.
+CASE-01,CHK-04,Present,Present,Bench verification report VVR-200-01 Rev A records pressure stability within the specified tolerance for all 10 test runs.,The pressure stability test has a report ID and a result. All 10 runs met tolerance.
+CASE-02,CHK-01,Present,Present,intended to provide continuous positive airway pressure for adults with obstructive sleep apnea at home. Intended users are adult patients and their caregivers.,Both the purpose and intended users are stated.
+CASE-02,CHK-02,Not found,Not found,n/a,The excerpt contains no IFU or labeling evidence.
+CASE-02,CHK-03,Present,Present,"The ISO 14971 risk management report RMR-200-02 Rev B records the occluded-tubing scenario, the related alert control, and the residual risk review.",RMR-200-02 Rev B identifies the risk report and records a control and residual risk review.
+CASE-02,CHK-04,Present,Present,Simulated-use validation report VVR-200-08 Rev A records successful completion of the defined setup task by all 12 participants without assistance.,The simulated-use report is identified. All 12 participants completed setup unassisted.
+CASE-03,CHK-01,Present,Present,intended to deliver continuous positive airway pressure to treat obstructive sleep apnea in adults at home. Intended users are adult patients and their caregivers.,Both the purpose and intended users are stated.
+CASE-03,CHK-02,Present,Present,"The device is supplied with AeroSleep CPAP-200 Instructions for Use, IFU-200-EN Rev B.",The IFU is identified by title and document ID.
+CASE-03,CHK-03,Partial,Partial,Risk management was considered during development.,The excerpt mentions risk management without identifying a record or its outputs.
+CASE-03,CHK-04,Partial,Partial,Testing completed successfully,"The excerpt mentions testing without naming a test, identifying a report, or giving a concrete result."
